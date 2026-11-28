@@ -44,7 +44,7 @@ KeyZen은 Windows용 키 리매퍼입니다. 유저 모드 저수준 키보드 �
 
 ## 1분 시작
 
-1. **받기.** [릴리스](https://github.com/iamallyouneed/KeyZen/releases/latest)에서 `KeyZen-1.0.2-windows-x64.zip` 을 받아 아무 폴더에나 압축을 풉니다. 설치 프로그램이 없습니다.
+1. **받기.** [릴리스](https://github.com/iamallyouneed/KeyZen/releases/latest)에서 `KeyZen-1.0.4-windows-x64.zip` 을 받아 아무 폴더에나 압축을 풉니다. 설치 프로그램이 없습니다.
 2. **실행.** `keyzen.exe` 를 실행하면 콘솔 없이 백그라운드로 뜨고, 알림 영역에 아이콘이 생깁니다.
 3. **설정 고르기.** 트레이 아이콘을 마우스 오른쪽 버튼으로 클릭하고 **Choose key config...** 로 `examples\keyzen.yaml` 을 고릅니다.
 4. **쳐 보기.** CapsLock을 누른 채 `H J K L` 을 치면 ← ↓ ↑ → 가 입력됩니다. CapsLock만 짧게 누르면 Esc, Space를 누르고 있는 동안에는 기호 레이어가 켜집니다.
