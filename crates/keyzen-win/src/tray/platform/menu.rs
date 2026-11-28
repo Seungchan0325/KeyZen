@@ -113,7 +113,7 @@ fn toggle_pause(hwnd: HWND) {
         return;
     }
     state.paused = paused;
-    icon::update_tooltip(hwnd, paused);
+    icon::update_state(hwnd, paused);
 }
 
 fn toggle_start_at_login(hwnd: HWND) {
@@ -179,7 +179,7 @@ fn choose_key_config(hwnd: HWND) {
     state.settings.key_config_path = path;
     if resuming && state.runtime_tx.send(RuntimeCommand::Pause(false)).is_ok() {
         state.paused = false;
-        icon::update_tooltip(hwnd, false);
+        icon::update_state(hwnd, false);
         tracing::info!(
             target: "keyzen_win::lifecycle",
             "remapping resumed after loading a valid key config"

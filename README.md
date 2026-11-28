@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/keyzen.svg" width="112" height="112" alt="KeyZen 아이콘: 키캡 위에 그린 붓 원(ensō)">
+</p>
+
 <h1 align="center">KeyZen</h1>
 
 <h3 align="center">
@@ -162,7 +166,7 @@ layers:
 
 - `keyzen.exe` 를 처음 실행하면 `%APPDATA%\KeyZen\settings.yaml` 과 `%APPDATA%\KeyZen\keyzen.yaml` (빈 `base` 레이어)을 자동으로 만듭니다.
 - 저장된 키 설정이 없거나 유효하지 않으면 tray는 paused 상태로 시작합니다. 그 상태에서도 **Choose key config...** 로 유효한 설정을 골라 복구할 수 있습니다.
-- tooltip은 실행 중 `KeyZen`, 일시정지 중 `KeyZen (Paused)` 로 표시됩니다. 로그인 직후 Explorer가 아직 준비되지 않아 아이콘 등록에 실패해도 앱은 종료하지 않고 스스로 다시 시도합니다.
+- 아이콘은 실행 중 주황색 붓 원(ensō)이 그려진 키캡, 일시정지 중 회색 키캡으로 바뀝니다. tooltip은 실행 중 `KeyZen`, 일시정지 중 `KeyZen (Paused)` 로 표시됩니다. 로그인 직후 Explorer가 아직 준비되지 않아 아이콘 등록에 실패해도 앱은 종료하지 않고 스스로 다시 시도합니다.
 - 시작, 트레이 등록, 런타임 상태, 오류는 `%APPDATA%\KeyZen\keyzen.log` 에 기록됩니다. 로그가 5MB를 넘으면 `keyzen.log.1` 로 이동합니다.
 - 실행 중에는 `tray.running` 마커가 있고 정상 종료 시 제거됩니다. 강제 종료나 프로세스 충돌로 마지막 기록을 남기지 못하면 다음 실행 로그에 이전 세션이 정상 종료되지 않았다고 남습니다.
 
