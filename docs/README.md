@@ -39,4 +39,4 @@ cargo run                               # 트레이 실행 (로그: %APPDATA%\Ke
 - 설정이 적용되지 않으면 트레이 메뉴에서 파일을 다시 고르세요. 설정 파일은 자동으로 다시 읽지 않습니다.
 - 잘못된 설정이면 tray가 paused 상태로 시작합니다. `Pause` 를 끄기 전에 유효한 설정을 고르세요.
 - 자세한 증상별 해결은 [메인 README의 문제 해결](../README.md#문제가-생겼을-때)과 [앱 설정 가이드](application-settings.md)를 보세요.
-- 그래도 해결되지 않으면 [이슈](https://github.com/iamallyouneed/KeyZen/issues)로 알려 주세요.
+- 그래도 해결되지 않으면 [이슈](https://github.com/seungchan0325/KeyZen/issues)로 알려 주세요.
