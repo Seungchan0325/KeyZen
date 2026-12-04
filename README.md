@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iamallyouneed/KeyZen/releases/latest"><img src="https://img.shields.io/github/v/release/iamallyouneed/KeyZen?label=release&color=2ea44f" alt="release"></a>
+  <a href="https://github.com/seungchan0325/KeyZen/releases/latest"><img src="https://img.shields.io/github/v/release/seungchan0325/KeyZen?label=release&color=2ea44f" alt="release"></a>
   <img src="https://img.shields.io/badge/Rust-2024-000000?logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Windows-x64%20%7C%20x86-0078D4?logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License">
@@ -44,7 +44,7 @@ KeyZen은 Windows용 키 리매퍼입니다. 유저 모드 저수준 키보드 �
 
 ## 1분 시작
 
-1. **받기.** [릴리스](https://github.com/iamallyouneed/KeyZen/releases/latest)에서 `KeyZen-1.0.4-windows-x64.zip` 을 받아 아무 폴더에나 압축을 풉니다. 설치 프로그램이 없습니다.
+1. **받기.** [릴리스](https://github.com/seungchan0325/KeyZen/releases/latest)에서 `KeyZen-1.0.4-windows-x64.zip` 을 받아 아무 폴더에나 압축을 풉니다. 설치 프로그램이 없습니다.
 2. **실행.** `keyzen.exe` 를 실행하면 콘솔 없이 백그라운드로 뜨고, 알림 영역에 아이콘이 생깁니다.
 3. **설정 고르기.** 트레이 아이콘을 마우스 오른쪽 버튼으로 클릭하고 **Choose key config...** 로 `examples\keyzen.yaml` 을 고릅니다.
 4. **쳐 보기.** CapsLock을 누른 채 `H J K L` 을 치면 ← ↓ ↑ → 가 입력됩니다. CapsLock만 짧게 누르면 Esc, Space를 누르고 있는 동안에는 기호 레이어가 켜집니다.
@@ -55,7 +55,7 @@ KeyZen은 Windows용 키 리매퍼입니다. 유저 모드 저수준 키보드 �
 
 ## 설치
 
-KeyZen은 포터블입니다. [릴리스](https://github.com/iamallyouneed/KeyZen/releases/latest)에서 zip을 받아 압축을 풀고 `keyzen.exe` 를 실행하면 끝입니다. 설치 프로그램도, Windows 서비스도, 드라이버도 없습니다. 일반 사용자 세션용 프로그램이라 보통 관리자 권한이 필요 없습니다.
+KeyZen은 포터블입니다. [릴리스](https://github.com/seungchan0325/KeyZen/releases/latest)에서 zip을 받아 압축을 풀고 `keyzen.exe` 를 실행하면 끝입니다. 설치 프로그램도, Windows 서비스도, 드라이버도 없습니다. 일반 사용자 세션용 프로그램이라 보통 관리자 권한이 필요 없습니다.
 
 zip에는 실행 파일 하나가 들어 있습니다.
 
@@ -184,7 +184,7 @@ layers:
 | 원인을 모르겠다 | `%APPDATA%\KeyZen\keyzen.log` 를 확인하세요. 비정상 종료 여부도 다음 실행에 기록됩니다 |
 | 완전히 끄고 싶다 | 트레이 메뉴에서 `Quit` 을 고르세요 |
 
-그래도 안 되면 [이슈](https://github.com/iamallyouneed/KeyZen/issues)로 알려 주세요. 설정 항목별 자세한 설명은 [docs/configuration.md](docs/configuration.md) 에 있습니다.
+그래도 안 되면 [이슈](https://github.com/seungchan0325/KeyZen/issues)로 알려 주세요. 설정 항목별 자세한 설명은 [docs/configuration.md](docs/configuration.md) 에 있습니다.
 
 ## 특징
 
